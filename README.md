@@ -23,9 +23,9 @@ CS2400 Final - create a calculator that takes in user input of numbers, parenthe
 2. Verify Installations
     java - version
 3. Clone Repository
-    git clone <https://github.com/lyronnguyen-pixel/ExpressionCalculator/tree/main>
+    git clone <https://github.com/skzworlddomination/ExpressionCalculator.git>
 4. Navigate to project directory
-5. Runt eh automated tests to verify setup
+5. Run the automated tests to verify setup
 
 ## Run Commands
 - run the program and input expressions in the console to receive outputs
@@ -36,7 +36,7 @@ CS2400 Final - create a calculator that takes in user input of numbers, parenthe
 
 ## Sample Output
 
-Input - "4+3*5"
+Input - "4+3**5"
 Output -    postfix: [3,5,*,4,+] 
             result: 19
 
