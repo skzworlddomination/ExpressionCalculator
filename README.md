@@ -36,7 +36,7 @@ CS2400 Final - create a calculator that takes in user input of numbers, parenthe
 
 ## Sample Output
 
-Input - "4+3**5"
+Input - "4+3 \*5"
 Output -    postfix: [3,5,*,4,+] 
             result: 19
 
@@ -50,3 +50,6 @@ Output -    postfix: [3,5,*,4,+]
 ## Team Memebers
 - Lyron Nguyen
 - Leo Zhang
+
+## AI Disclosure
+AI was used for program testing and work distribution
